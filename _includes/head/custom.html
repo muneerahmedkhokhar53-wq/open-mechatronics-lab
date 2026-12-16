@@ -1,14 +1,33 @@
 <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"></script>
 <script>
   window.MathJax = {
-    tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']], packages: {'[+]': ['ams']} },
+    tex: { inlineMath: [['$', '$'], ['\\\\(', '\\\\)']], displayMath: [['$$', '$$'], ['\\\\[', '\\\\]']], packages: {'[+]': ['ams']} },
     options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] },
     svg: { fontCache: 'global' }
   };
 </script>
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+<link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
 <style>
 model-viewer { width:100%; min-height:420px; background:#f2f4f7; border-radius:12px; }
 .project-actions { display:flex; flex-wrap:wrap; gap:.75rem; margin:1rem 0; }
-.project-actions a { display:inline-block; padding:.65rem 1rem; border-radius:6px; background:#2457a7; color:#fff; text-decoration:none; }
+.project-actions a { display:inline-block; padding:.65rem 1rem; border-radius:6px; background:#07852b; color:#fff; text-decoration:none; }
+.oml-intro { max-width: 920px; margin: 2rem auto 3rem; text-align:center; }
+.oml-intro .oml-eyebrow { color:#07852b; font-size:.78rem; font-weight:800; letter-spacing:.12em; }
+.oml-intro h2 { color:#414141; border:0; font-size:clamp(2rem,4vw,3rem); line-height:1.2; margin:.5rem 0 1rem; }
+.oml-intro p:last-child { color:#59636b; font-size:1.12rem; line-height:1.8; }
+.oml-project-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; margin:1.5rem 0 2rem; }
+.oml-project-card { border:1px solid #e8ecef; border-top:5px solid #07852b; border-radius:8px; padding:1.35rem; background:#fff; box-shadow:0 5px 18px rgba(20,45,35,.05); }
+.oml-project-card.oml-blue { border-top-color:#123c70; }
+.oml-project-card.oml-grey { border-top-color:#78858e; }
+.oml-project-card h3 { color:#123c70; margin-top:.6rem; }
+.oml-project-card p { color:#59636b; font-size:.94rem; }
+.oml-project-card a { color:#07852b; font-weight:700; }
+.oml-tag { color:#07852b; font-size:.68rem; font-weight:800; letter-spacing:.09em; }
+.oml-blue .oml-tag { color:#123c70; }
+.oml-grey .oml-tag { color:#65727c; }
+.oml-transparency { border-left:4px solid #07852b; background:#f5f8f6; padding:1rem 1.2rem; margin:2rem 0; }
+.oml-transparency strong { color:#123c70; }
+.oml-transparency p { margin:.35rem 0 0; }
+@media(max-width:800px) { .oml-project-grid { grid-template-columns:1fr; } .oml-intro { margin:1.5rem auto 2rem; } }
 </style>
