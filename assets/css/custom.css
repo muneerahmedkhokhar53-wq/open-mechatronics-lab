@@ -1,0 +1,45 @@
+/* Open Mechatronics Lab — clean white, green and navy identity */
+:root {
+  --oml-green: #07852b;
+  --oml-green-dark: #056b24;
+  --oml-navy: #123c70;
+  --oml-ink: #414141;
+  --oml-muted: #66717a;
+  --oml-line: #e8ecef;
+  --oml-soft: #f5f8f6;
+}
+html { scroll-behavior: smooth; }
+body { background: #fff; color: var(--oml-ink); font-family: "Lato", "Helvetica Neue", Arial, sans-serif; }
+a { color: #397f8e; }
+a:hover { color: var(--oml-green); }
+.masthead { background: #fff; border-bottom: 1px solid var(--oml-line); box-shadow: none; }
+.masthead__inner-wrap { padding-top: .7em; padding-bottom: .7em; }
+.site-title, .masthead__menu-item a { color: var(--oml-navy) !important; }
+.site-title { font-weight: 800; letter-spacing: -.035em; }
+.greedy-nav { background: #fff; }
+.greedy-nav a { color: #626d75 !important; font-size: .88em; }
+.greedy-nav a:hover { color: var(--oml-green) !important; }
+.page__hero--overlay { background: #fff !important; color: var(--oml-ink) !important; text-shadow: none !important; min-height: 250px; }
+.page__hero--overlay .page__title, .page__hero--overlay .page__lead { color: var(--oml-ink) !important; text-shadow: none !important; }
+.page__hero--overlay .page__title { font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 800; }
+.page__hero--overlay .btn { background: var(--oml-green); border: 1px solid var(--oml-green); border-radius: 5px; color: #fff !important; text-shadow: none; }
+.page__hero--overlay .btn:hover { background: var(--oml-green-dark); }
+.page__content { font-size: 1.03em; line-height: 1.8; }
+.page__content h2 { color: var(--oml-navy); border-bottom: 2px solid var(--oml-line); padding-bottom: .35em; margin-top: 2em; }
+.page__content h3 { color: var(--oml-green-dark); }
+.feature__wrapper { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.1rem; margin: 2rem 0; }
+.feature__item { background: #fff; border: 1px solid var(--oml-line); border-top: 4px solid var(--oml-green); border-radius: 8px; padding: 1.25rem; box-shadow: 0 5px 18px rgba(20,45,35,.05); }
+.feature__item:nth-child(2) { border-top-color: var(--oml-navy); }
+.feature__item:nth-child(3) { border-top-color: #78858e; }
+.feature__item .archive__item-title { color: var(--oml-navy); }
+.feature__item .btn { background: var(--oml-green); border-radius: 4px; color: #fff !important; }
+.archive__item { border: 1px solid var(--oml-line); border-radius: 8px; padding: 1rem; background: #fff; }
+.notice, .notice--primary { border-left: 4px solid var(--oml-green); background: var(--oml-soft); }
+.page__footer { background: #f7f9f8; border-top: 1px solid var(--oml-line); color: var(--oml-muted); }
+.page__footer a { color: var(--oml-navy); }
+.sidebar .author__name { color: var(--oml-navy); }
+.btn, button { border-radius: 4px; }
+@media (max-width: 800px) {
+  .feature__wrapper { grid-template-columns: 1fr; }
+  .page__hero--overlay { min-height: 200px; }
+}
