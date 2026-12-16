@@ -11,19 +11,6 @@ header:
     - label: "Browse Software"
       url: /software/
 excerpt: "Open-source robotics, engineering, CAD, simulation and research."
-feature_row:
-  - title: "Hardware & CAD"
-    excerpt: "Explore robot mechanisms, SOLIDWORKS assemblies, engineering drawings, STEP/STL exports and build documentation."
-    url: /hardware/
-    btn_label: "Explore hardware"
-  - title: "Software & Simulation"
-    excerpt: "Discover robotics software, Python tools, AI vision, kinematics, motion studies and reproducible simulations."
-    url: /software/
-    btn_label: "Explore software"
-  - title: "Research & Blog"
-    excerpt: "Read technical explainers, project updates, modelling decisions and research notes for robotics learners."
-    url: /blog/
-    btn_label: "Read the blog"
 ---
 
 <div class="oml-intro">
@@ -32,7 +19,23 @@ feature_row:
   <p>Open Mechatronics Lab is an independent learning and research platform sharing practical robotics projects, mechanical designs, simulation workflows and engineering knowledge. Our goal is to make designs easier to inspect, reproduce and improve.</p>
 </div>
 
-{% include feature_row %}
+<div class="oml-feature-grid">
+  <article class="oml-feature-card">
+    <h3>Hardware &amp; CAD</h3>
+    <p>Explore robot mechanisms, SOLIDWORKS assemblies, engineering drawings, STEP/STL exports and build documentation.</p>
+    <a href="{{ '/hardware/' | relative_url }}">Explore hardware →</a>
+  </article>
+  <article class="oml-feature-card oml-feature-blue">
+    <h3>Software &amp; Simulation</h3>
+    <p>Discover robotics software, Python tools, AI vision, kinematics, motion studies and reproducible simulations.</p>
+    <a href="{{ '/software/' | relative_url }}">Explore software →</a>
+  </article>
+  <article class="oml-feature-card oml-feature-grey">
+    <h3>Research &amp; Blog</h3>
+    <p>Read technical explainers, project updates, modelling decisions and research notes for robotics learners.</p>
+    <a href="{{ '/blog/' | relative_url }}">Read the blog →</a>
+  </article>
+</div>
 
 ## Featured robotics projects
 
