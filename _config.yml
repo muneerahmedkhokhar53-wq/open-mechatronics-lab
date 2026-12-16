@@ -1,0 +1,90 @@
+title: "Open Mechatronics Lab"
+subtitle: "Open-source robotics, CAD, simulation & research"
+name: "Open Mechatronics Lab"
+description: "Open-source hardware, CAD models, simulations, and kinematics tutorials for students and researchers."
+url: "https://muneerahmedkhokhar53-wq.github.io"
+baseurl: "/open-mechatronics-lab"
+repository: "muneerahmedkhokhar53-wq/open-mechatronics-lab"
+remote_theme: "mmistakes/minimal-mistakes@4.26.2"
+minimal_mistakes_skin: "default"
+locale: "en-US"
+timezone: "Asia/Karachi"
+search: true
+breadcrumbs: true
+masthead_title: "Open Mechatronics Lab"
+github_username: "muneerahmedkhokhar53-wq"
+email: "muneerahmedkhokhar53@gmail.com"
+markdown: kramdown
+highlighter: rouge
+permalink: /:categories/:title/
+paginate: 8
+mathjax: true
+collections:
+  hardware:
+    output: true
+    permalink: /hardware/:name/
+  software:
+    output: true
+    permalink: /software/:name/
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true
+      toc: true
+  - scope:
+      path: ""
+      type: hardware
+    values:
+      layout: single
+      author_profile: true
+      toc: true
+  - scope:
+      path: ""
+      type: software
+    values:
+      layout: single
+      author_profile: true
+      toc: true
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+plugins:
+  - jekyll-remote-theme
+  - jekyll-include-cache
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-paginate
+  - jemoji
+include:
+  - _pages
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - .github
+author:
+  name: "Open Mechatronics Lab"
+  bio: "Open-source robotics engineering, CAD, simulation and education."
+  location: "Pakistan"
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/muneerahmedkhokhar53-wq"
+footer:
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/muneerahmedkhokhar53-wq"
+    - label: "Contact"
+      icon: "fas fa-fw fa-envelope"
+      url: "mailto:muneerahmedkhokhar53@gmail.com"
