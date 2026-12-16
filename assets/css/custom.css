@@ -43,3 +43,14 @@ a:hover { color: var(--oml-green); }
   .feature__wrapper { grid-template-columns: 1fr; }
   .page__hero--overlay { min-height: 200px; }
 }
+
+/* Stable homepage feature cards: avoid theme feature-row width constraints */
+.feature__wrapper { display: block !important; }
+.oml-feature-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.25rem; width:100%; margin:2rem 0 3rem; align-items:stretch; }
+.oml-feature-card { display:flex; flex-direction:column; align-items:flex-start; width:auto !important; min-width:0; box-sizing:border-box; padding:1.5rem; border:1px solid var(--oml-line); border-top:5px solid var(--oml-green); border-radius:9px; background:#fff; box-shadow:0 5px 18px rgba(20,45,35,.05); }
+.oml-feature-card.oml-feature-blue { border-top-color:var(--oml-navy); }
+.oml-feature-card.oml-feature-grey { border-top-color:#78858e; }
+.oml-feature-card h3 { margin:.15rem 0 .7rem; color:var(--oml-navy); font-size:1.35rem; line-height:1.3; }
+.oml-feature-card p { margin:0 0 1.2rem; color:#59636b; line-height:1.7; }
+.oml-feature-card a { margin-top:auto; color:var(--oml-green); font-weight:700; }
+@media(max-width:800px) { .oml-feature-grid { grid-template-columns:1fr; } }
