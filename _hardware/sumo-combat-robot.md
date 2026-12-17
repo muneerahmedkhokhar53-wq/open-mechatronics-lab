@@ -9,48 +9,48 @@ tags: [sumo-robot, combat-robotics, embedded-systems, sensors, CAD]
 
 This page documents the Sumo Combat Robot as a complete mechatronics system: chassis and CAD, drive train, opponent detection, embedded control, electronics, simulation and test results.
 
-**Development status:** Project documentation framework. Add the verified robot-specific specifications and media before publishing performance claims.
+**Development status:** Project documentation framework. Add the verified robot specific specifications and media before publishing performance claims.
 
 ## CAD design
 
-- Native SOLIDWORKS parts and assembly: Pending upload.
-- STEP/STL exports: Pending upload.
-- Dimensioned drawings and chassis layout: Pending upload.
-- Exploded view and bill of materials: Pending upload.
+ Native SOLIDWORKS parts and assembly: Pending upload.
+ STEP/STL exports: Pending upload.
+ Dimensioned drawings and chassis layout: Pending upload.
+ Exploded view and bill of materials: Pending upload.
 
-Store files in `assets/cad/sumo-combat-robot/`.
+Store files in`assets/cad/sumo-combat-robot/`.
 
 ## CAD model video
 
 Assembly walkthrough, drivetrain explanation and mechanism demonstration: **Pending upload**.
 
-Store video in `assets/videos/sumo-combat-robot/`.
+Store video in`assets/videos/sumo-combat-robot/`.
 
 ## Simulation
 
-Add the simulator and version, wheel-ground contact assumptions, mass/inertia properties, motor model, traction assumptions and test scenarios.
+Add the simulator and version, wheel ground contact assumptions, mass/inertia properties, motor model, traction assumptions and test scenarios.
 
-- Full robot simulation: Pending.
-- Drive and turning tests: Pending.
-- Sensor coverage visualization: Pending.
+ Full robot simulation: Pending.
+ Drive and turning tests: Pending.
+ Sensor coverage visualization: Pending.
 
 ## Circuit and electronics
 
-Document the controller, motor drivers, battery and regulators, wiring, sensor placement, current limits and emergency-stop method.
+Document the controller, motor drivers, battery and regulators, wiring, sensor placement, current limits and emergency stop method.
 
-- Circuit schematic: Pending upload.
-- Wiring diagram and pin map: Pending upload.
-- Electrical bill of materials: Pending verification.
+ Circuit schematic: Pending upload.
+ Wiring diagram and pin map: Pending upload.
+ Electrical bill of materials: Pending verification.
 
 ## Source code
 
-Upload firmware and any supporting desktop tools to `assets/code/sumo-combat-robot/`.
+Upload firmware and any supporting desktop tools to`assets/code/sumo-combat-robot/`.
 
-Document sensor polling, opponent-detection conditions, motor-control states, timeout behaviour and how the robot transitions between search, approach and attack modes.
+Document sensor polling, opponent detection conditions, motor control states, timeout behaviour and how the robot transitions between search, approach and attack modes.
 
 ## Kinematics and motion model
 
-For a differential-drive approximation with wheel radius `r`, track width `b`, and left/right wheel angular velocities `omega_L` and `omega_R`:
+For a differential drive approximation with wheel radius`r`, track width`b`, and left/right wheel angular velocities`omega_L` and`omega_R`:
 
 $$
 v = \frac{r}{2}(\omega_R+\omega_L), \qquad
@@ -63,10 +63,10 @@ Use this model only if the final drivetrain is differential drive. If the robot 
 
 Publish measured and simulated results separately. Useful records include:
 
-- Opponent detection range and sensor field of view.
-- Detection latency and false-positive rate.
-- Straight-line speed, turning behaviour and stopping distance.
-- Battery voltage under load and motor current.
-- Match-test outcomes and repeatability.
+ Opponent detection range and sensor field of view.
+ Detection latency and false positive rate.
+ Straight line speed, turning behaviour and stopping distance.
+ Battery voltage under load and motor current.
+ Match test outcomes and repeatability.
 
 No performance values are claimed until test data is uploaded.
