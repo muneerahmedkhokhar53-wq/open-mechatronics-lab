@@ -55,12 +55,12 @@ Each project page contains:
 
 ## File conventions
 
- Native CAD:`.SLDPRT`,`.SLDASM`
- Neutral CAD:`.STEP` /`.STP`
- Mesh:`.STL`
- Interactive preview:`.GLB`
- Drawings and circuit diagrams:`.PDF`,`.PNG`,`.SVG`
- Videos:`.MP4`
- Source code:`.INO`,`.PY`, and project specific source files
+- Native CAD:`.SLDPRT`,`.SLDASM`
+- Neutral CAD:`.STEP` /`.STP`
+- Mesh:`.STL`
+- Interactive preview:`.GLB`
+- Drawings and circuit diagrams:`.PDF`,`.PNG`,`.SVG`
+- Videos:`.MP4`
+- Source code:`.INO`,`.PY`, and project specific source files
 
 Include units, revision, dependencies, license and validation notes with every release. Upload files into the matching project folder under`assets/`; replace each pending link on the project page when a file is ready.
