@@ -6,7 +6,7 @@ header:
   overlay_color: "#ffffff"
   overlay_filter: "0"
   actions:
-    - label: "Explore Hardware"
+    - label: "Explore Robotics Projects"
       url: /hardware/
     - label: "Browse Software"
       url: /software/
@@ -16,60 +16,78 @@ excerpt: "Open-source robotics, engineering, CAD, simulation and research."
 <div class="oml-intro">
   <p class="oml-eyebrow">OPEN-SOURCE ROBOTICS • CAD • SIMULATION • RESEARCH</p>
   <h2>Build, simulate, understand, and share robotics.</h2>
-  <p>Open Mechatronics Lab is an independent learning and research platform sharing practical robotics projects, mechanical designs, simulation workflows and engineering knowledge. Our goal is to make designs easier to inspect, reproduce and improve.</p>
+  <p>Open Mechatronics Lab is an independent learning and research platform sharing practical robotics projects, mechanical designs, simulation workflows and engineering knowledge. Explore each robot through its CAD design, motion studies, electronics, code, kinematics and documented results.</p>
 </div>
 
 <div class="oml-feature-grid">
   <article class="oml-feature-card">
     <h3>Hardware &amp; CAD</h3>
-    <p>Explore robot mechanisms, SOLIDWORKS assemblies, engineering drawings, STEP/STL exports and build documentation.</p>
-    <a href="{{ '/hardware/' | relative_url }}">Explore hardware →</a>
+    <p>Robot mechanisms, SOLIDWORKS assemblies, engineering drawings, STEP/STL exports and build documentation.</p>
+    <a href="{{ '/hardware/' | relative_url }}">Explore all robot projects →</a>
   </article>
   <article class="oml-feature-card oml-feature-blue">
     <h3>Software &amp; Simulation</h3>
-    <p>Discover robotics software, Python tools, AI vision, kinematics, motion studies and reproducible simulations.</p>
-    <a href="{{ '/software/' | relative_url }}">Explore software →</a>
+    <p>Python tools, embedded control, robotics simulation, AI vision, kinematics and reproducible workflows.</p>
+    <a href="{{ '/software/' | relative_url }}">Browse software →</a>
   </article>
   <article class="oml-feature-card oml-feature-grey">
-    <h3>Research &amp; Blog</h3>
-    <p>Read technical explainers, project updates, modelling decisions and research notes for robotics learners.</p>
+    <h3>Research &amp; Learning</h3>
+    <p>Technical notes, modelling decisions, engineering calculations and transparent project progress.</p>
     <a href="{{ '/blog/' | relative_url }}">Read the blog →</a>
   </article>
 </div>
 
-## Featured robotics projects
+## Robotics project library
+
+Explore five robot projects. Each project has a dedicated technical page with clearly separated sections for CAD files, CAD walkthrough videos, simulation, circuits, source code, results and kinematics.
 
 <div class="oml-project-grid">
   <article class="oml-project-card">
-    <span class="oml-tag">MECHANICAL DESIGN</span>
-    <h3>Tendon-Driven Continuum Robot</h3>
-    <p>A two-section continuum manipulator study covering tendon routing, mechanical architecture, piecewise-constant-curvature modelling and simulation.</p>
-    <a href="{{ '/hardware/project-1/' | relative_url }}">Explore the TDCR project →</a>
+    <span class="oml-tag">ROBOTIC MANIPULATOR</span>
+    <h3>SCARA Robot</h3>
+    <p>Selective-compliance assembly robot design, joint layout, workspace and motion analysis.</p>
+    <a href="{{ '/hardware/scara-robot/' | relative_url }}">Open SCARA project →</a>
   </article>
   <article class="oml-project-card oml-blue">
-    <span class="oml-tag">ROBOTICS • KINEMATICS</span>
-    <h3>Humanoid Robot Design</h3>
-    <p>A SOLIDWORKS-based humanoid design study exploring joint layout, actuator packaging, mechanical linkages and kinematic evaluation.</p>
-    <a href="{{ '/hardware/' | relative_url }}">Explore hardware projects →</a>
+    <span class="oml-tag">CONTINUUM ROBOTICS</span>
+    <h3>Tendon-Driven Continuum Robot</h3>
+    <p>Two-section flexible manipulator, tendon routing, bending behaviour and piecewise-constant-curvature modelling.</p>
+    <a href="{{ '/hardware/project-1/' | relative_url }}">Open continuum project →</a>
   </article>
-  <article class="oml-project-card oml-grey">
-    <span class="oml-tag">AI • COMPUTER VISION</span>
-    <h3>AI Vision-Guided 4WD Robot</h3>
-    <p>A low-cost mobile robotics platform combining Python, OpenCV, visual input and ESP32 wireless control.</p>
-    <a href="{{ '/software/' | relative_url }}">Explore software →</a>
+  <article class="oml-project-card oml-orange">
+    <span class="oml-tag">MOBILE ROBOTICS</span>
+    <h3>Sumo Combat Robot</h3>
+    <p>Competition robot platform for opponent detection, sensing, drive control and strategy development.</p>
+    <a href="{{ '/hardware/sumo-combat-robot/' | relative_url }}">Open Sumo project →</a>
+  </article>
+  <article class="oml-project-card oml-purple">
+    <span class="oml-tag">TRANSFORMABLE MECHANISMS</span>
+    <h3>Transformer Robot</h3>
+    <p>Mechanical transformation concept covering linkage design, actuation, motion sequence and mechanism constraints.</p>
+    <a href="{{ '/hardware/transformer-robot/' | relative_url }}">Open Transformer project →</a>
+  </article>
+  <article class="oml-project-card oml-green">
+    <span class="oml-tag">AUTONOMOUS MOBILE ROBOT</span>
+    <h3>Four-Wheel Rover</h3>
+    <p>Four-wheel mobile platform for chassis design, drive control, sensing, navigation and embedded software.</p>
+    <a href="{{ '/hardware/four-wheel-rover/' | relative_url }}">Open Rover project →</a>
   </article>
 </div>
 
-## What you will find here
+## A consistent engineering record
 
-- **Open hardware:** CAD resources, design rationale, dimensions and manufacturing notes.
-- **Software tools:** source code, setup instructions and reusable robotics examples.
-- **Simulation:** model assumptions, kinematics, motion analysis and reproducible results.
-- **Learning resources:** approachable explanations connecting engineering theory with practical robotics.
+Every robot page follows the same structure:
+- **CAD design:** native files, STEP/STL exports, drawings and design notes.
+- **CAD model video:** assembly walkthrough and motion demonstration.
+- **Simulation:** model setup, assumptions, solver settings and simulation files.
+- **Circuit & electronics:** wiring diagrams, schematics, components and power details.
+- **Code:** firmware, scripts, dependencies and setup instructions.
+- **Kinematics:** coordinate frames, equations, forward/inverse models and workspace.
+- **Results:** plots, tables, measurements and validation status.
 
 <div class="oml-transparency">
   <strong>Research transparency</strong>
-  <p>Simulation results describe a model under stated assumptions. They are not presented as physical testing or experimental validation unless those tests have actually been performed.</p>
+  <p>Sections that do not yet have released files or verified data are marked as pending. Simulation results are not presented as physical testing, and planned work is not presented as completed work.</p>
 </div>
 
 ## Collaborate with the lab

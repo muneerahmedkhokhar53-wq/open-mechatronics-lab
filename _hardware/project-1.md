@@ -1,64 +1,91 @@
 ---
-title: "Tendon-Driven Continuum Robot (TDCR)"
+title: "Tendon-Driven Continuum Robot"
 permalink: /hardware/project-1/
-excerpt: "Mechanical design, tendon routing and kinematic modelling for a two-section continuum robot."
-tags: [continuum-robotics, tendon-driven, CAD, kinematics]
+excerpt: "A two-section tendon-driven continuum manipulator with CAD, simulation and piecewise-constant-curvature modelling."
+tags: [continuum-robotics, tendon-driven, CAD, kinematics, simulation]
 ---
-## Project overview
-This project documents a tendon-driven continuum robot with two bending sections. The aim is to publish the mechanical design, kinematic assumptions, simulation workflow and reproducible engineering data.
 
-**Development status:** CAD and analytical modelling template. Replace placeholders with verified measurements and results before presenting them as validated findings.
+# Project overview
 
-## Interactive 3D CAD preview
-Upload `assets/models/tdcr-assembly.glb` to enable this viewer.
-<model-viewer src="{{ '/assets/models/tdcr-assembly.glb' | relative_url }}" alt="Tendon-driven continuum robot CAD assembly" camera-controls auto-rotate shadow-intensity="1" exposure="1"></model-viewer>
+This project documents a tendon-driven continuum robot with two bending sections. The technical record is organized around mechanical design, tendon routing, actuation, simulation, electronics and kinematics.
 
-## Mechanical architecture
-The design concept uses two tendon-driven bending sections. Each section has a flexible backbone and tendon paths routed through spacer/disc structures. Tendon displacement produces curvature; coordinated actuation changes bending direction and magnitude.
+**Development status:** CAD and modelling documentation are in progress. Files, simulation outputs and experimental measurements will be linked only when they are available and verified.
 
-Record section lengths, tendon count and angular locations, routing radii, disc count/spacing/thickness/material, actuator and spool dimensions, joint limits and collision clearances.
+## CAD design
 
-## Bill of Materials
-| Item | Component | Qty. | Specification |
-|---|---|---:|---|
-| 1 | Backbone | 2 | Material and dimensions TBD |
-| 2 | Spacer discs | TBD | CAD-defined geometry |
-| 3 | Tendons | TBD | Cable type, diameter and rated load TBD |
-| 4 | Actuators | TBD | Selection pending torque analysis |
-| 5 | Spools / pulleys | TBD | Effective radius and retention TBD |
-| 6 | Frame and fasteners | TBD | Design-specific |
-| 7 | Controller and drivers | TBD | Electrical architecture TBD |
+Store native and exchange-format files in `assets/cad/continuum-robot/`.
 
-## CAD downloads
-Place released files in `assets/cad/` and replace these links:
-- [Assembly STEP](#)
-- [Assembly STL](#)
-- [SOLIDWORKS assembly](#)
-- [Engineering drawings](#)
+- [SOLIDWORKS assembly — pending](#)
+- [STEP assembly — pending](#)
+- [STL parts — pending](#)
+- [Engineering drawings — pending](#)
+- [Open CAD asset folder](https://github.com/muneerahmedkhokhar53-wq/open-mechatronics-lab/tree/main/assets/cad)
 
-## Kinematics: piecewise constant curvature
-For a section approximated by constant curvature, define bending angle $\theta$, curvature $\kappa$, arc length $L$, and bending-plane orientation $\phi$:
+## CAD model video
+
+Upload the assembly walkthrough or motion-study recording to `assets/videos/continuum-robot/`.
+
+**CAD walkthrough video:** Pending upload.
+
+## Simulation
+
+Document the simulator, model version, coordinate frames, tendon constraints, material assumptions, solver settings and collision checks.
+
+- Simulation project: Pending upload.
+- Motion-study video: Pending upload.
+- Simulation plots and exported data: Pending upload.
+
+## Circuit and electronics
+
+Publish the complete wiring diagram, controller pin map, motor-driver interface, power distribution and emergency-stop approach.
+
+- Circuit schematic: Pending upload.
+- Wiring diagram: Pending upload.
+- Bill of materials: Pending verification.
+
+## Source code
+
+Upload controller firmware and analysis scripts to `assets/code/continuum-robot/`. Include dependency versions, wiring assumptions and run instructions.
+
+- Firmware: Pending upload.
+- Kinematics scripts: Pending upload.
+- Simulation scripts: Pending upload.
+
+## Kinematics
+
+The piecewise-constant-curvature (PCC) model approximates each bending section as a circular arc. For a section with bending angle `theta` and arc length `L`:
+
 $$
 \kappa = \frac{\theta}{L}, \qquad R = \frac{1}{\kappa}
 $$
-For a tendon at radial offset $d_i$ and angular location $\alpha_i$, one idealized tendon-length relation is:
+
+For a tendon at radial offset `d_i` and angular position `alpha_i`, an idealized tendon-length relation is:
+
 $$
 \ell_i = L - d_i\theta\cos(\phi-\alpha_i)
 $$
-The sign convention must be checked against the CAD coordinate frame. For three equally spaced tendons, use $\alpha_i \in \{0, 2\pi/3, 4\pi/3\}$ only if this matches the actual geometry.
 
-For two sections, compose transforms in physical order: $T_0^2 = T_0^1 T_1^2$. Derive each transform from the actual frame definitions and backbone assumptions.
+The sign convention and tendon positions must be checked against the final CAD coordinate frame. For a two-section robot, compose section transforms in physical order:
 
-## Simulation and validation plan
-1. Verify CAD dimensions and coordinate frames.
-2. Derive tendon displacement-to-curvature mapping for actual routing geometry.
-3. Implement forward kinematics and compare against a CAD motion study.
-4. Sample workspace and check self-collision and actuator limits.
-5. Report numerical error, solver tolerances and parameter sensitivity.
-6. Separate analytical, simulated and experimentally measured results.
+$$
+T_0^2 = T_0^1 T_1^2
+$$
 
-## Research data to publish
-CAD revision and units, tendon routing dimensions, material properties, motor torque and spool radius, solver settings and physical validation status.
+The forward and inverse models, Jacobian, workspace and singularity analysis will be added with the verified geometry and frame definitions.
 
-## Contributing
-Open an issue or submit a pull request with CAD revisions, derivations, test cases or documentation improvements. Include screenshots and explain how each change was verified.
+## Results and validation
+
+No numerical performance result is claimed on this page yet. Add the following when computed or measured:
+
+- CAD-to-kinematics pose comparison.
+- End-effector workspace plots.
+- Tendon displacement versus bending angle.
+- Actuator travel and torque estimates.
+- Collision and joint-limit checks.
+- Experimental measurements, if physical tests are performed.
+
+Clearly label every result as analytical, simulated or experimentally measured.
+
+## Contribute
+
+Suggestions, CAD revisions, derivations and reproducible test cases are welcome through the [GitHub repository](https://github.com/muneerahmedkhokhar53-wq/open-mechatronics-lab).
