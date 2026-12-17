@@ -6,11 +6,11 @@ permalink: /about/
 Open Mechatronics Lab shares open source hardware, CAD models, simulation workflows and kinematics tutorials to help students and researchers build, understand and improve robotics systems.
 
 ## How to use the resources
- Study design rationale, drawings and mathematical derivations.
- Reuse CAD and software where the associated license permits.
- Reproduce simulations using published parameters and dependencies.
- Cite the relevant project release or repository commit.
- Report errors and suggest improvements through GitHub issues.
+- Study design rationale, drawings and mathematical derivations.
+- Reuse CAD and software where the associated license permits.
+- Reproduce simulations using published parameters and dependencies.
+- Cite the relevant project release or repository commit.
+- Report errors and suggest improvements through GitHub issues.
 
 ## Collaborate and contribute
 1. Fork the repository.
