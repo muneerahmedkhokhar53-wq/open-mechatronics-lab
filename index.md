@@ -77,13 +77,13 @@ Explore five robot projects. Each project has a dedicated technical page with cl
 ## A consistent engineering record
 
 Every robot page follows the same structure:
- **CAD design:** native files, STEP/STL exports, drawings and design notes.
- **CAD model video:** assembly walkthrough and motion demonstration.
- **Simulation:** model setup, assumptions, solver settings and simulation files.
- **Circuit & electronics:** wiring diagrams, schematics, components and power details.
- **Code:** firmware, scripts, dependencies and setup instructions.
- **Kinematics:** coordinate frames, equations, forward/inverse models and workspace.
- **Results:** plots, tables, measurements and validation status.
+- **CAD design:** native files, STEP/STL exports, drawings and design notes.
+- **CAD model video:** assembly walkthrough and motion demonstration.
+- **Simulation:** model setup, assumptions, solver settings and simulation files.
+- **Circuit & electronics:** wiring diagrams, schematics, components and power details.
+- **Code:** firmware, scripts, dependencies and setup instructions.
+- **Kinematics:** coordinate frames, equations, forward/inverse models and workspace.
+- **Results:** plots, tables, measurements and validation status.
 
 <div class="oml-transparency">
 <strong>Research transparency</strong>
