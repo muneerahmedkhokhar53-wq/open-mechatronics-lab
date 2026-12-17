@@ -13,15 +13,15 @@ This project page is the technical home for the SCARA (Selective Compliance Asse
 
 ## CAD design
 
- [SCARA Robot GitHub repository](https://github.com/muneerahmedkhokhar53-wq/SCARA-Robot)
- [SOLIDWORKS assembly Assem1.SLDASM](https://github.com/muneerahmedkhokhar53-wq/SCARA-Robot)
- [STEP/STL exports and drawings add when published](https://github.com/muneerahmedkhokhar53-wq/SCARA-Robot)
+- [SCARA Robot GitHub repository](https://github.com/muneerahmedkhokhar53-wq/SCARA-Robot)
+- [SOLIDWORKS assembly Assem1.SLDASM](https://github.com/muneerahmedkhokhar53-wq/SCARA-Robot)
+- [STEP/STL exports and drawings add when published](https://github.com/muneerahmedkhokhar53-wq/SCARA-Robot)
 
 For browser friendly preview, add a GLB export to`assets/models/scara-robot/`.
 
 ## CAD model video
 
- [SCARA ROBOT demonstration video](https://github.com/muneerahmedkhokhar53-wq/SCARA-Robot)
+- [SCARA ROBOT demonstration video](https://github.com/muneerahmedkhokhar53-wq/SCARA-Robot)
 
 When possible, add a direct MP4 or embedded video preview here and include a short walkthrough of the assembly and joint motion.
 
@@ -60,10 +60,10 @@ Here`a1` and`a2` are link lengths and`theta1`,`theta2` are joint angles. The ver
 
 Add verified outputs as they become available:
 
- Joint range and reachable workspace.
- Forward/inverse kinematics test cases.
- Trajectory tracking and motion study comparison.
- Collision and singularity checks.
- Simulation versus measurement comparison, if physical tests are performed.
+- Joint range and reachable workspace.
+- Forward/inverse kinematics test cases.
+- Trajectory tracking and motion study comparison.
+- Collision and singularity checks.
+- Simulation versus measurement comparison, if physical tests are performed.
 
 **Current status:** CAD assembly and demonstration media are available in the linked repository; simulation, circuit, code and validated results remain to be documented.
