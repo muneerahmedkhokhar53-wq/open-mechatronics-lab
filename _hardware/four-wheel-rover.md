@@ -13,10 +13,10 @@ This page documents a four wheel rover as a mobile robotics platform. It provide
 
 ## CAD design
 
- Native SOLIDWORKS assembly and parts: Pending upload.
- STEP/STL exports: Pending upload.
- Chassis drawings and wheel layout: Pending upload.
- Exploded view and bill of materials: Pending upload.
+- Native SOLIDWORKS assembly and parts: Pending upload.
+- STEP/STL exports: Pending upload.
+- Chassis drawings and wheel layout: Pending upload.
+- Exploded view and bill of materials: Pending upload.
 
 Store files in`assets/cad/four-wheel-rover/`.
 
@@ -32,17 +32,17 @@ Store video in`assets/videos/four-wheel-rover/`.
 
 Add the simulation project, wheel ground contact model, mass/inertia values, motor characteristics, sensor configuration and environment.
 
- Rover motion simulation: Pending.
- Turning radius and obstacle tests: Pending.
- Sensor/navigation simulation: Pending.
+- Rover motion simulation: Pending.
+- Turning radius and obstacle tests: Pending.
+- Sensor/navigation simulation: Pending.
 
 ## Circuit and electronics
 
 Document controller, motor driver, battery, voltage regulation, wheel motor wiring, sensor interfaces and power budget.
 
- Circuit schematic: Pending upload.
- Wiring and pin map: Pending upload.
- Power budget: Pending verification.
+- Circuit schematic: Pending upload.
+- Wiring and pin map: Pending upload.
+- Power budget: Pending verification.
 
 Store files in`assets/circuits/four-wheel-rover/`.
 
@@ -67,10 +67,10 @@ A four wheel rover may use differential, skid steer, Ackermann or another drive 
 
 Publish measured results with units, test conditions and repeatability:
 
- Maximum and controllable speed.
- Turning radius and odometry error.
- Obstacle/sensor detection performance.
- Runtime and battery voltage under load.
- Simulation to hardware comparison, if physical tests are performed.
+- Maximum and controllable speed.
+- Turning radius and odometry error.
+- Obstacle/sensor detection performance.
+- Runtime and battery voltage under load.
+- Simulation to hardware comparison, if physical tests are performed.
 
 No numerical performance claims are made until results are verified and uploaded.
