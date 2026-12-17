@@ -13,10 +13,10 @@ This page documents the Sumo Combat Robot as a complete mechatronics system: cha
 
 ## CAD design
 
- Native SOLIDWORKS parts and assembly: Pending upload.
- STEP/STL exports: Pending upload.
- Dimensioned drawings and chassis layout: Pending upload.
- Exploded view and bill of materials: Pending upload.
+- Native SOLIDWORKS parts and assembly: Pending upload.
+- STEP/STL exports: Pending upload.
+- Dimensioned drawings and chassis layout: Pending upload.
+- Exploded view and bill of materials: Pending upload.
 
 Store files in`assets/cad/sumo-combat-robot/`.
 
@@ -30,17 +30,17 @@ Store video in`assets/videos/sumo-combat-robot/`.
 
 Add the simulator and version, wheel ground contact assumptions, mass/inertia properties, motor model, traction assumptions and test scenarios.
 
- Full robot simulation: Pending.
- Drive and turning tests: Pending.
- Sensor coverage visualization: Pending.
+- Full robot simulation: Pending.
+- Drive and turning tests: Pending.
+- Sensor coverage visualization: Pending.
 
 ## Circuit and electronics
 
 Document the controller, motor drivers, battery and regulators, wiring, sensor placement, current limits and emergency stop method.
 
- Circuit schematic: Pending upload.
- Wiring diagram and pin map: Pending upload.
- Electrical bill of materials: Pending verification.
+- Circuit schematic: Pending upload.
+- Wiring diagram and pin map: Pending upload.
+- Electrical bill of materials: Pending verification.
 
 ## Source code
 
@@ -63,10 +63,10 @@ Use this model only if the final drivetrain is differential drive. If the robot 
 
 Publish measured and simulated results separately. Useful records include:
 
- Opponent detection range and sensor field of view.
- Detection latency and false positive rate.
- Straight line speed, turning behaviour and stopping distance.
- Battery voltage under load and motor current.
- Match test outcomes and repeatability.
+- Opponent detection range and sensor field of view.
+- Detection latency and false positive rate.
+- Straight line speed, turning behaviour and stopping distance.
+- Battery voltage under load and motor current.
+- Match test outcomes and repeatability.
 
 No performance values are claimed until test data is uploaded.
