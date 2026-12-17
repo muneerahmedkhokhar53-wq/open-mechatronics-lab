@@ -13,10 +13,10 @@ This page documents the Transformer Robot, focusing on the mechanism that change
 
 ## CAD design
 
- Native SOLIDWORKS parts and assembly: Pending upload.
- STEP/STL exports: Pending upload.
- Exploded view and engineering drawings: Pending upload.
- Transformation mechanism detail: Pending upload.
+- Native SOLIDWORKS parts and assembly: Pending upload.
+- STEP/STL exports: Pending upload.
+- Exploded view and engineering drawings: Pending upload.
+- Transformation mechanism detail: Pending upload.
 
 Store files in`assets/cad/transformer-robot/`.
 
@@ -32,9 +32,9 @@ Store video in`assets/videos/transformer-robot/`.
 
 Document the simulation software, rigid body assumptions, joint definitions, contact pairs, actuator inputs, solver settings and transformation sequence.
 
- Mechanism/motion study: Pending.
- Full body transformation simulation: Pending.
- Stress or structural analysis: Pending, if performed.
+- Mechanism/motion study: Pending.
+- Full body transformation simulation: Pending.
+- Stress or structural analysis: Pending, if performed.
 
 ## Circuit and electronics
 
@@ -54,11 +54,11 @@ Store files in`assets/code/transformer-robot/`. Include actuator calibration, st
 
 The correct model depends on the actual linkage and transformation architecture. Add:
 
- Link lengths and joint coordinate definitions.
- Constraint equations and mobility/degree of freedom analysis.
- Forward kinematics for each configuration.
- Actuator displacement to joint motion mapping.
- Collision free transformation path and limit checks.
+- Link lengths and joint coordinate definitions.
+- Constraint equations and mobility/degree of freedom analysis.
+- Forward kinematics for each configuration.
+- Actuator displacement to joint motion mapping.
+- Collision free transformation path and limit checks.
 
 Do not assign a specific linkage model until the CAD mechanism and joint types are confirmed.
 
