@@ -15,11 +15,11 @@ This project documents a tendon driven continuum robot with two bending sections
 
 Store native and exchange format files in`assets/cad/continuum-robot/`.
 
- [SOLIDWORKS assembly pending](#)
- [STEP assembly pending](#)
- [STL parts pending](#)
- [Engineering drawings pending](#)
- [Open CAD asset folder](https://github.com/muneerahmedkhokhar53-wq/open-mechatronics-lab/tree/main/assets/cad)
+- [SOLIDWORKS assembly pending](#)
+- [STEP assembly pending](#)
+- [STL parts pending](#)
+- [Engineering drawings pending](#)
+- [Open CAD asset folder](https://github.com/muneerahmedkhokhar53-wq/open-mechatronics-lab/tree/main/assets/cad)
 
 ## CAD model video
 
@@ -31,25 +31,25 @@ Upload the assembly walkthrough or motion study recording to`assets/videos/conti
 
 Document the simulator, model version, coordinate frames, tendon constraints, material assumptions, solver settings and collision checks.
 
- Simulation project: Pending upload.
- Motion study video: Pending upload.
- Simulation plots and exported data: Pending upload.
+- Simulation project: Pending upload.
+- Motion study video: Pending upload.
+- Simulation plots and exported data: Pending upload.
 
 ## Circuit and electronics
 
 Publish the complete wiring diagram, controller pin map, motor driver interface, power distribution and emergency stop approach.
 
- Circuit schematic: Pending upload.
- Wiring diagram: Pending upload.
- Bill of materials: Pending verification.
+- Circuit schematic: Pending upload.
+- Wiring diagram: Pending upload.
+- Bill of materials: Pending verification.
 
 ## Source code
 
 Upload controller firmware and analysis scripts to`assets/code/continuum-robot/`. Include dependency versions, wiring assumptions and run instructions.
 
- Firmware: Pending upload.
- Kinematics scripts: Pending upload.
- Simulation scripts: Pending upload.
+- Firmware: Pending upload.
+- Kinematics scripts: Pending upload.
+- Simulation scripts: Pending upload.
 
 ## Kinematics
 
@@ -77,12 +77,12 @@ The forward and inverse models, Jacobian, workspace and singularity analysis wil
 
 No numerical performance result is claimed on this page yet. Add the following when computed or measured:
 
- CAD to kinematics pose comparison.
- End effector workspace plots.
- Tendon displacement versus bending angle.
- Actuator travel and torque estimates.
- Collision and joint limit checks.
- Experimental measurements, if physical tests are performed.
+- CAD to kinematics pose comparison.
+- End effector workspace plots.
+- Tendon displacement versus bending angle.
+- Actuator travel and torque estimates.
+- Collision and joint limit checks.
+- Experimental measurements, if physical tests are performed.
 
 Clearly label every result as analytical, simulated or experimentally measured.
 
