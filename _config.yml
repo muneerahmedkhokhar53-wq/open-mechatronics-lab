@@ -1,7 +1,7 @@
 title: "Open Mechatronics Lab"
-subtitle: "Open-source robotics, CAD, simulation & research"
+subtitle: "Open source robotics, CAD, simulation & research"
 name: "Open Mechatronics Lab"
-description: "Open-source hardware, CAD models, simulations, and kinematics tutorials for students and researchers."
+description: "Open source hardware, CAD models, simulations, and kinematics tutorials for students and researchers."
 url: "https://muneerahmedkhokhar53-wq.github.io"
 baseurl: "/open-mechatronics-lab"
 repository: "muneerahmedkhokhar53-wq/open-mechatronics-lab"
@@ -74,7 +74,7 @@ exclude:
   - .github
 author:
   name: "Open Mechatronics Lab"
-  bio: "Open-source robotics engineering, CAD, simulation and education."
+ bio: "Open source robotics engineering, CAD, simulation and education."
   location: "Pakistan"
   links:
     - label: "GitHub"
