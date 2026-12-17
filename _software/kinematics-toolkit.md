@@ -8,11 +8,11 @@ tags: [python, matlab, kinematics]
 This page is the home for reusable kinematics and simulation code. Add source files, tests and versioned examples before describing a feature as implemented.
 
 ## Planned modules
-- Homogeneous coordinate transforms and rotation utilities.
-- Forward and inverse kinematics for serial manipulators.
-- Workspace sampling and visualization.
-- Piecewise constant curvature continuum-robot model.
-- Numerical comparison and error reporting.
+ Homogeneous coordinate transforms and rotation utilities.
+ Forward and inverse kinematics for serial manipulators.
+ Workspace sampling and visualization.
+ Piecewise constant curvature continuum robot model.
+ Numerical comparison and error reporting.
 
 ## Installation
 ```bash
@@ -43,4 +43,4 @@ def dh_transform(theta, d, a, alpha):
     ], dtype=float)
 ```
 
-Add simulation GIFs to `assets/simulations/`. Each solver should include unit tests, analytical cases, tolerances, units and coordinate-frame documentation. Screenshots alone are not reproducible evidence.
+Add simulation GIFs to`assets/simulations/`. Each solver should include unit tests, analytical cases, tolerances, units and coordinate frame documentation. Screenshots alone are not reproducible evidence.
